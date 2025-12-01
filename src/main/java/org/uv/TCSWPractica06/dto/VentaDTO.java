@@ -45,7 +45,7 @@ public class VentaDTO {
     }
     
     public void setMontoTotal(BigDecimal venta){
-    
+        
     }
 
     public List<DetalleVenta> getDetalles() {
